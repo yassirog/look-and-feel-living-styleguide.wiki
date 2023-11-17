@@ -4,3 +4,8 @@ We hebben allemaal een eigen pagina gemaakt van een bepaalde onderdeel van de li
 Ik zelf had het onderdeel Typografie
 
 ## Code
+Ik heb eerst de livingstyle guide uitgelegt en liet daarna een voorbeeld laten zien, ook code.
+Bijvoorbeeld bij de fonts die ze gebruikten bij body teksten, koppen en quotes
+
+![image](https://github.com/yassirog/look-and-feel-living-styleguide/assets/144006281/0fe5dbc6-aac2-48df-8a62-86790dba9814)
+
