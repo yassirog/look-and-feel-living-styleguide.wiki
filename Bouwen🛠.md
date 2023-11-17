@@ -19,3 +19,13 @@ html:
                 <li>Raleway voor koppen en quotes</li>
                 <br>
                 <p class="Raleway">Raleway</p>
+
+css:
+
+body {
+    font-family: 'Open Sans', sans-Serif;
+  }
+
+.Raleway {
+  font-family: 'Raleway', sans-serif;
+}
