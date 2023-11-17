@@ -68,6 +68,7 @@ Voor de hover effect op de afbeeldingen worden transitions en scale effecten geb
   --img-transition: .3s;
   --img-hidden: hidden;
   --img-scale: scale(1.1);
+
 Logo
 Spatwater heeft een simpele logo met 2 kleuren waarvan ze een ronde vorm met een figuur erin gebruiken en daarnaast de tekst SPATwater.
 
@@ -373,15 +374,15 @@ body.dark-theme {
 Scrollbar
 Dit is de stijl voor de aangepaste scrollbar
 
-`::-webkit-scrollbar {`
-  `width: .60rem;`
-  `background-color: var(--scroll-bar-color);`
-`}`
+`::-webkit-scrollbar {
+  width: .60rem;
+  background-color: var(--scroll-bar-color);
+}
 
-`::-webkit-scrollbar-thumb {`
-  `background-color: var(--scroll-thumb-color);`
-`}`
+::-webkit-scrollbar-thumb {
+  background-color: var(--scroll-thumb-color);
+}
 
-`::-webkit-scrollbar-thumb:hover {`
-  `background-color: var(--text-color-light);`
-`}`
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--text-color-light);
+}`
