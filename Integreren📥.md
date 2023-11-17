@@ -1,1 +1,1 @@
-https://tristankatte.github.io/look-and-feel-living-styleguide/code/
+Je kan onze website zijn op de live versie van Github: https://tristankatte.github.io/look-and-feel-living-styleguide/code/
