@@ -9,3 +9,12 @@ Bijvoorbeeld bij de fonts die ze gebruikten bij body teksten, koppen en quotes
 
 ![image](https://github.com/yassirog/look-and-feel-living-styleguide/assets/144006281/0fe5dbc6-aac2-48df-8a62-86790dba9814)
 
+html:
+                <li>Open Sans voor body teksten</li> 
+                  <br>
+                <p>Open Sans</p>
+                
+                <br>
+                <li>Raleway voor koppen en quotes</li>
+                <br>
+                <p class="Raleway">Raleway</p>
